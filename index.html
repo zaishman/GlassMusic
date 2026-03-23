@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>GlassMusic</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+
+
+<nav> 
+    <div class="nav-buttons">
+        <button id="close"></button>
+        <button id="minimize"></button>
+    </div>
+
+    <div class= "app-name">
+      <p>GlassMusic</p>
+   </div>
+</nav>
+
+<div class="player-container">
+
+
+  <div class="pixel-frame">
+
+    <div class="album-cover" id="dropArea">
+      <img id="coverImage" src="GLASSMUSIC.png" alt="Album Cover" class="cover-image" />
+      <div class="song-name" id="songName"> No Song Playing </div>
+      </div>
+      
+
+      <div class="controls">
+
+      <button id="prev" class="prev-button"> 
+        <img src="1.png" alt="Previous">
+        </button>
+
+        <button id="play" class="play-button"> 
+        <img src="3.png" alt="Play/Pause">
+        </button>
+
+        <button id="next" class="next-button"> 
+        <img src="2.png" alt="Next">
+        </button>
+</div>
+
+    <div class="progress-bar-area">
+        <span class= "time-display" id="currentTime">0:00</span>
+    <div class="progress-bar-container">
+    <div class="progressBar" id="progressBar">
+    </button>
+    </div>
+    </div>
+    <button id="repeat" class="repeat-button">
+    <img src="symbols.png" alt="Repeat">
+    </div>
+    
+    <div class="file-input-container">
+    <input type="file" id="fileInput" accept="audio/*"/>
+    <audio id="audio"></audio>
+    <label for="fileInput" class="filename"></label>
+  </div>
+        
+
+
+
+    <div class="glass">
+      </div>
+    <script src="./node_modules/jsmediatags/dist/jsmediatags.min.js"></script>
+    <script src="./script.js">
+      console.log("INLINE SCRIPT RUNNING");
+    </script>
+  </body>
+</html>
